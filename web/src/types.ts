@@ -1,0 +1,3 @@
+export interface LineRes { label: string; current: { name: string }; recommended: { name: string; share: number }[]; reason: string; stages: { current: number; optimised: number }; topOptions: { modelId: string; name: string; tier: number; inPrice: number; outPrice: number; monthlyCost: number }[] }
+export interface Res { current: number; optimised: number; monthlySavings: number; annualSavings: number; savingsPct: number; levers: Record<string, number>; verdict: string; lines: LineRes[] }
+export const usd = (n: number) => n.toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
